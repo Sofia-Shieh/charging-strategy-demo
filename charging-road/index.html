@@ -16,30 +16,32 @@ li{list-style:none}
 :root{--deep:#103c3b;--green:#008365;--teal:#00a77e}
 .slide{color:var(--deep)}
 header{margin:4.8rem 7.5rem 0;display:flex;align-items:center;justify-content:space-between;height:14.4rem}
-h1{display:flex;align-items:center;font-size:5.7rem;font-weight:810;gap:1.55rem;line-height:1.35;letter-spacing:-.1rem}
-h1 .n{color:var(--green);font-size:6.55rem;letter-spacing:-.18rem;padding-top:.77rem}
-.title p{font-size:2.66rem;line-height:1.5;font-weight:450;margin-top:1.3rem}
-.title strong{color:var(--green);font-weight:770;display:inline-block;box-shadow:inset 0 -.5em #c1f8de}
+h1{display:flex;align-items:center;font-size:6.5rem;font-weight:840;gap:1.55rem;line-height:1.35;letter-spacing:-.1rem}
+h1 .n{color:var(--green);font-size:7.5rem;letter-spacing:-.18rem;padding-top:.77rem}
+.title p{font-size:2.83rem;line-height:1.45;font-weight:490;margin-top:.85rem}
+.title strong{color:var(--green);font-weight:810;display:inline-block;box-shadow:inset 0 -.5em #c1f8de}
 .goal{position:relative}
-.goal h2{font-weight:640;font-size:2.6rem;line-height:1.35;margin-bottom:1.4rem}
-.goal+.goal{border-left:.2rem solid #c8e1db;padding-left:6.8rem}
-.goal>div{font-size:6.6rem;display:flex;align-items:center;gap:1.65rem;letter-spacing:-.15rem}
-.goal svg{width:4.4rem;height:2.7rem;color:#77a898;margin-top:-.6rem}
+.goal h2{font-weight:790;font-size:3.35rem;line-height:1.25;margin-bottom:1.1rem}
+.goal+.goal{border-left:.2rem solid #c8e1db;padding-left:6rem}
+.goal>div{font-size:7.9rem;display:flex;align-items:baseline;gap:1.8rem;letter-spacing:-.2rem}
+.goal>div>span{font-size:.8em;color:#264b49}
+.goal svg{width:5.3rem;height:3.25rem;color:#5f9989;align-self:center;margin-top:-.6rem}
 .goal small{font-size:.6em;font-weight:500;padding-left:.3rem}
 .goal b{color:var(--green);min-width:1.7em}
-.goal:last-child b{color:#ed681a;min-width:1.93em}
+.goal:last-child b{color:#e95e0c;min-width:2.07em}
 .road{width:192rem;height:67rem;position:absolute;left:0;top:21rem}
 .stage{position:absolute;top:21rem;height:67rem;width:44rem;left:calc(8rem + 44rem * var(--i));text-align:center}
-.stop{position:absolute;top:var(--y);left:15.7rem;width:12.6rem;height:12.6rem;display:grid;place-items:center;border-radius:50%;background:white;box-shadow:0 .65rem 1.7rem #04473829;translate:0 -50%}
-.stop span{color:white;display:grid;place-items:center;letter-spacing:-.1rem;border-radius:50%;font-size:5.35rem;padding-top:.8rem;width:10.65rem;height:10.65rem;background:var(--color)}
-.target{position:absolute;display:flex;align-items:baseline;justify-content:center;gap:1.3rem;width:100%;font-size:2.6rem;font-weight:620;line-height:1.4}
-.target .n{font-size:6.85rem;color:var(--color);letter-spacing:-.2rem}
-.high .target{top:3.8rem}.low .target{bottom:3.6rem}
-.target:before{content:'';position:absolute;height:4rem;width:.3rem;left:calc(50% - .15rem);background:var(--color)}
-.high .target:before{top:7rem}.low .target:before{bottom:8.25rem}
+.stop{position:absolute;top:var(--y);left:50%;width:17.4rem;height:17.4rem;display:grid;place-items:center;border-radius:50%;background:white;box-shadow:0 .65rem 1.7rem #04473829;translate:-50% -50%;z-index:1}
+.stop span{color:white;display:grid;place-items:center;letter-spacing:-.16rem;border-radius:50%;font-size:8.3rem;padding-top:1.05rem;width:15.4rem;height:15.4rem;background:var(--color)}
+.target{position:absolute;display:flex;align-items:baseline;justify-content:center;gap:1.45rem;width:100%;font-size:3.05rem;font-weight:735;line-height:1.35}
+.target .n{font-size:8.2rem;color:var(--color);letter-spacing:-.24rem}
+.high .target{top:2.35rem}.low .target{bottom:1.9rem}
+.target:before{content:'';position:absolute;height:4.1rem;width:.35rem;left:calc(50% - .175rem);background:var(--color);border-radius:.3rem}
+.high .target:before{top:8.15rem}.low .target:before{bottom:9.1rem}
 .copy{position:absolute;width:100%}
-.high .copy{top:35rem}.low .copy{top:3.9rem}
-.copy h2{font-size:3.4rem;line-height:1.3;font-weight:780;margin-bottom:1.5rem;color:var(--color)}
+.high .copy{top:34.2rem}.low .copy{top:2.85rem}
+.copy h2{font-size:4.4rem;line-height:1.27;font-weight:845;margin:0 auto 1.35rem;color:var(--color);width:max-content;position:relative;padding-inline:.12em}
+.copy h2::after{content:'';position:absolute;z-index:-1;inset:auto 0 .02em;height:.3em;background:currentColor;opacity:.13;transform-origin:left;transform:scaleX(var(--mark,1))}
 .copy p{font-size:2.47rem;line-height:1.6;font-weight:440;color:#2a4948}
 .copy strong{font-weight:690;color:#103f3e}
 footer{position:absolute;bottom:4.65rem;left:7.5rem;right:7.5rem;display:flex;align-items:center;justify-content:space-between;background:#e9faf4;border-radius:2rem;height:11.4rem;padding:0 4.2rem}
@@ -80,9 +82,9 @@ footer b{background:#0d946e;color:white;font-size:2.32rem!important;border-radiu
   <use href="#grove" transform="translate(966 172) scale(.74)"/>
   <use href="#grove" transform="translate(1406 502) scale(.73)"/>
   <use href="#grove" transform="translate(1851 224) scale(.73)"/>
-  <use href="#flower" transform="translate(163 111)"/><use href="#flower" transform="translate(460 146)"/>
-  <use href="#flower" transform="translate(913 563)"/><use href="#flower" transform="translate(1327 117)"/>
-  <use href="#flower" transform="translate(1792 555)"/>
+  <use href="#flower" transform="translate(129 114)"/><use href="#flower" transform="translate(469 146)"/>
+  <use href="#flower" transform="translate(926 558)"/><use href="#flower" transform="translate(1352 121)"/>
+  <use href="#flower" transform="translate(1807 555)"/>
   <g id="car">
     <rect x="-48" y="-17" width="104" height="49" rx="18" fill="#075449" opacity=".38"/>
     <rect x="-39" y="-26" width="21" height="53" rx="5" fill="#1d354c"/><rect x="19" y="-26" width="21" height="53" rx="5" fill="#1d354c"/>
@@ -97,24 +99,24 @@ footer b{background:#0d946e;color:white;font-size:2.32rem!important;border-radiu
   </g>
 </svg>
 <article class="stage high" style="--i:0;--color:#1470d4;--y:22rem">
-  <div class="target">桩效<span class="n" data-value="100 0 1000">220</span></div>
+  <div class="target">桩效目标<span class="n" data-value="100 0 1000">220</span></div>
   <div class="stop"><span class="n">Q1</span></div>
-  <div class="copy" data-step="0"><h2>加快电价配置</h2><p>按月采购电网基础电价，<br>缩短抓取和设置时间。<br>确保月初按时切换电价，<br>避免电价倒挂造成资金损失。</p></div>
+  <div class="copy"><h2>加快电价配置</h2><p data-step="0">按月采购电网基础电价，<br>缩短抓取和设置时间。<br>确保月初按时切换电价，<br>避免电价倒挂造成资金损失。</p></div>
 </article>
 <article class="stage low" style="--i:1;--color:#e36315;--y:45rem">
-  <div class="target">桩效<span class="n" data-value="220 0 1000">240</span></div>
+  <div class="target">桩效目标<span class="n" data-value="220 0 1000">240</span></div>
   <div class="stop"><span class="n">Q2</span></div>
-  <div class="copy" data-step="1"><h2>精细定价试点</h2><p>在<strong>杭州、上海、深圳</strong>绘制场站画像，<br>按供需和竞争力分组匹配策略。<br>按战区、城市、区块分层测试<br><strong>动态定价策略 3.0</strong>，选定各城策略。</p></div>
+  <div class="copy"><h2>精细定价试点</h2><p data-step="1">在<strong>杭州、上海、深圳</strong>绘制场站画像，<br>按供需和竞争力分组匹配策略。<br>按战区、城市、区块分层测试<br><strong>动态定价策略 3.0</strong>，选定各城策略。</p></div>
 </article>
 <article class="stage high" style="--i:2;--color:#7151cb;--y:22rem">
-  <div class="target">桩效<span class="n" data-value="340 0 1000">262</span></div>
+  <div class="target">桩效目标<span class="n" data-value="340 0 1000">262</span></div>
   <div class="stop"><span class="n">Q3</span></div>
-  <div class="copy" data-step="2"><h2>全国分批推广</h2><p>AI 实时跟踪竞品站价格和利用率，<br>动态调整单站价格。<br>先在<strong>每个战区 1 座核心城市</strong>落地，<br>再覆盖二线城市，最后推向全国。</p></div>
+  <div class="copy"><h2>全国分批推广</h2><p data-step="2">AI 实时跟踪竞品站价格和利用率，<br>动态调整单站价格。<br>先在<strong>每个战区 1 座核心城市</strong>落地，<br>再覆盖二线城市，最后推向全国。</p></div>
 </article>
 <article class="stage low" style="--i:3;--color:#00845d;--y:45rem">
-  <div class="target">桩效<span class="n" data-value="460 0 1000">280</span></div>
+  <div class="target">桩效目标<span class="n" data-value="460 0 1000">280</span></div>
   <div class="stop"><span class="n">Q4</span></div>
-  <div class="copy" data-step="3"><h2>全面接入 AI 定价</h2><p>AI 根据各站供需与竞争情况<br>动态调价，保障分层策略稳定运行。<br>由<strong>运营人员审核</strong>单站调价方案，<br>确保各站定价合理。</p></div>
+  <div class="copy"><h2>全面接入 AI 定价</h2><p data-step="3">AI 根据各站供需与竞争情况<br>动态调价，保障分层策略稳定运行。<br>由<strong>运营人员审核</strong>单站调价方案，<br>确保各站定价合理。</p></div>
 </article>
 <footer data-in="6970 650 up 0.24"><h2>所需支持</h2><p><b class="n">01</b>每月采购电网基础电价</p><p><b class="n">02</b>实时获取周边竞品站价格及利用率</p><p><b class="n">03</b>浩瀚能源管理系统接入 AI</p></footer>
 </main>
@@ -195,12 +197,15 @@ footer b{background:#0d946e;color:white;font-size:2.32rem!important;border-radiu
     route.style.strokeDashoffset=L-d;
   });
   all('.stop').forEach((el,i)=>{
-    const num=all('.target .n')[i];
-    enter(el.firstElementChild,Q[i]-150,500,'pop',.38);
+    const num=all('.target .n')[i],heading=all('.copy h2')[i];
+    enter(el.firstElementChild,Q[i]-180,480,'fade',.72);
+    enter(heading,Q[i]-100,480,'fade',.7);
     effects.push(ms=>{
       const k=Math.sin(Math.PI*clamp((ms-Q[i]+180)/1000));
-      el.style.scale=1+k*.16;
-      num.style.scale=1+k*.18;
+      el.style.scale=1+k*.105;
+      num.style.scale=1+k*.115;
+      heading.style.scale=1+k*.07;
+      heading.style.setProperty('--mark',ease(clamp((ms-Q[i])/560)));
     });
   });
   function draw(time){
