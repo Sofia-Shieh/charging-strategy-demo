@@ -13,9 +13,9 @@ li{list-style:none}
 .slide{position:relative;isolation:isolate;overflow:hidden;background:white;width:192rem;height:108rem}
 .n{font:700 1em/1 var(--number);font-variant-numeric:tabular-nums}
 @media print{@page{size:16in 9in;margin:0}:root{font-size:8px}body{display:block;width:16in;height:9in;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
-:root{--ink:#143056;--blue:#2f73ab;--teal:#10887f;--muted:#465970;--rail:#d6e1ed;--pale:#eef3f9}
+:root{--ink:#143056;--blue:#2f73ab;--teal:#10887f;--orange:#db7104;--red:#ba3f32;--muted:#465970;--rail:#d6e1ed;--pale:#eef3f9}
 .slide{color:var(--ink)}
-header{position:absolute;top:5.35rem;left:8.4rem;right:8.4rem;display:grid;grid-template-columns:1fr 35.6rem 39rem;align-items:center;padding-bottom:3.85rem;background:linear-gradient(to right,#e7ae7d 20%,#7ecfec 20%) left bottom/100% .38rem no-repeat}
+header{position:absolute;top:5.35rem;left:8.4rem;right:8.4rem;display:grid;grid-template-columns:1fr 35.6rem 39rem;align-items:center;padding-bottom:3.85rem;background:linear-gradient(to right,#ed9829 20%,#7ecfec 20%) left bottom/100% .45rem no-repeat}
 h1{font-size:6.85rem;font-weight:820;line-height:1.27;letter-spacing:-.19rem}
 h1 .n{font-size:7.7rem;color:var(--blue);letter-spacing:-.23rem;margin-right:1.95rem;vertical-align:-.2rem}
 .intro p{margin-top:1.45rem;font-size:2.9rem;font-weight:465;line-height:1.46;color:#394e69}
@@ -30,12 +30,14 @@ h1 .n{font-size:7.7rem;color:var(--blue);letter-spacing:-.23rem;margin-right:1.9
 .value small{font-weight:550;font-size:.63em;padding-left:.35rem}
 .road{position:absolute;left:0;top:0;width:192rem;height:108rem;pointer-events:none}
 .plan{position:absolute;inset:0 8rem;display:grid;grid-template-columns:repeat(4,1fr)}
-.stage{position:relative;text-align:center}
+.stage{position:relative;text-align:center;--accent:var(--blue)}
+.stage:nth-child(2){--accent:var(--teal)}
+.stage:nth-child(3){--accent:var(--orange)}
+.stage:nth-child(4){--accent:var(--red)}
 .target{position:absolute;top:calc(var(--y) - 13.1rem);display:flex;justify-content:center;align-items:baseline;gap:1rem;width:100%;font-size:2.35rem;font-weight:510;line-height:1;color:var(--muted)}
-.target span{font-size:4.75rem;letter-spacing:-.1rem;color:var(--ink)}
-.stage:last-child .target span{color:var(--teal)}
-.stop{position:absolute;top:var(--y);left:50%;translate:-50% -50%;width:11.4rem;height:11.4rem;padding-top:.65rem;display:grid;place-items:center;background:var(--blue);border:.75rem solid white;box-shadow:0 .4rem 1.5rem #14305618;border-radius:50%;color:white;font-size:5.3rem;letter-spacing:-.08rem}
-.stage:last-child .stop{background:var(--teal)}
+.target span{font-size:4.75rem;letter-spacing:-.1rem;color:var(--accent)}
+.stage:nth-child(3) .target span{color:#c56300}
+.stop{position:absolute;top:var(--y);left:50%;translate:-50% -50%;width:11.4rem;height:11.4rem;padding-top:.65rem;display:grid;place-items:center;background:var(--accent);border:.75rem solid white;box-shadow:0 .4rem 1.5rem #14305618;border-radius:50%;color:white;font-size:5.3rem;letter-spacing:-.08rem}
 .stage::before{content:'';position:absolute;top:calc(var(--y) + 6.7rem);bottom:49.65rem;left:calc(50% - .1rem);border-left:.2rem dashed #afc9e0}
 .copy{position:absolute;top:61.1rem;width:100%}
 .stage+.stage .copy{border-left:.15rem solid var(--rail)}
@@ -46,7 +48,7 @@ footer h2{font-weight:670;font-size:2.65rem;padding-right:4.9rem;border-right:.1
 footer p{font-size:2.35rem;font-weight:465;display:flex;align-items:center;color:var(--muted);gap:1.15rem}
 footer svg{height:3.55rem;width:3.55rem;color:#3a72a8}
 footer p:nth-of-type(2) svg{color:#299c94}
-footer p:nth-of-type(3) svg{color:#ba3f32}
+footer p:nth-of-type(3) svg{color:var(--red)}
 </style>
 </head>
 <body>
@@ -179,7 +181,7 @@ footer p:nth-of-type(3) svg{color:#ba3f32}
     effects.push(ms=>{
       const phase=clamp((ms-Q[i]+200)/1150),pulse=Math.sin(Math.PI*phase)**2;
       node.style.scale=1+.09*pulse;
-      node.style.backgroundColor=ms<Q[i]-130?'#6885a3':'';
+      node.style.filter=ms<Q[i]-130?'saturate(.76)':'';
       target.style.scale=1+.06*pulse;
       target.style.translate='0 '+(-.7*pulse)+'rem';
     });
