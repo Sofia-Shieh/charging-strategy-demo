@@ -13,18 +13,19 @@ li{list-style:none}
 .slide{position:relative;isolation:isolate;overflow:hidden;background:white;width:192rem;height:108rem}
 .n{font:700 1em/1 var(--number);font-variant-numeric:tabular-nums}
 @media print{@page{size:16in 9in;margin:0}:root{font-size:8px}body{display:block;width:16in;height:9in;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
-:root{--ink:#122f36;--teal:#008166;--muted:#485e65;--rail:#d8e5e5}
+:root{--ink:#143056;--blue:#2f73ab;--teal:#10887f;--muted:#465970;--rail:#d6e1ed;--pale:#eef3f9}
 .slide{color:var(--ink)}
-header{position:absolute;top:5.35rem;left:8.4rem;right:8.4rem;display:grid;grid-template-columns:1fr 35.6rem 39rem;align-items:center;padding-bottom:3.85rem;border-bottom:.16rem solid var(--rail)}
+header{position:absolute;top:5.35rem;left:8.4rem;right:8.4rem;display:grid;grid-template-columns:1fr 35.6rem 39rem;align-items:center;padding-bottom:3.85rem;background:linear-gradient(to right,#e7ae7d 20%,#7ecfec 20%) left bottom/100% .38rem no-repeat}
 h1{font-size:6.85rem;font-weight:820;line-height:1.27;letter-spacing:-.19rem}
-h1 .n{font-size:7.7rem;color:var(--teal);letter-spacing:-.23rem;margin-right:1.95rem;vertical-align:-.2rem}
-.intro p{margin-top:1.45rem;font-size:2.9rem;font-weight:465;line-height:1.46;color:#3a545a}
+h1 .n{font-size:7.7rem;color:var(--blue);letter-spacing:-.23rem;margin-right:1.95rem;vertical-align:-.2rem}
+.intro p{margin-top:1.45rem;font-size:2.9rem;font-weight:465;line-height:1.46;color:#394e69}
 .goal{height:13.1rem;padding-left:5.3rem;border-left:.17rem solid var(--rail);display:flex;flex-direction:column;gap:1.85rem;justify-content:center}
 .goal h2{font-size:2.63rem;font-weight:650;line-height:1.35;display:flex;align-items:baseline;gap:1.3rem}
-.goal h2 span{font-weight:450;font-size:2.06rem;color:#536c71}
-.goal .value{display:flex;align-items:baseline;gap:1.6rem;font-size:7.85rem;color:var(--teal);letter-spacing:-.15rem;line-height:.94}
-.value>span{color:#63777b;font-size:.64em;font-weight:500}
-.value svg{width:4.8rem;height:2.8rem;align-self:center;color:#80a29d;margin-top:.45rem}
+.goal h2 span{font-weight:450;font-size:2.06rem;color:#526882}
+.goal .value{display:flex;align-items:baseline;gap:1.6rem;font-size:7.85rem;color:var(--blue);letter-spacing:-.15rem;line-height:.94}
+.goal:last-child .value{color:var(--teal)}
+.value>span{color:#60728b;font-size:.64em;font-weight:500}
+.value svg{width:4.8rem;height:2.8rem;align-self:center;color:#87a4bc;margin-top:.45rem}
 .value b{font-weight:700;white-space:nowrap}
 .value small{font-weight:550;font-size:.63em;padding-left:.35rem}
 .road{position:absolute;left:0;top:0;width:192rem;height:108rem;pointer-events:none}
@@ -33,16 +34,19 @@ h1 .n{font-size:7.7rem;color:var(--teal);letter-spacing:-.23rem;margin-right:1.9
 .target{position:absolute;top:calc(var(--y) - 13.1rem);display:flex;justify-content:center;align-items:baseline;gap:1rem;width:100%;font-size:2.35rem;font-weight:510;line-height:1;color:var(--muted)}
 .target span{font-size:4.75rem;letter-spacing:-.1rem;color:var(--ink)}
 .stage:last-child .target span{color:var(--teal)}
-.stop{position:absolute;top:var(--y);left:50%;translate:-50% -50%;width:11.4rem;height:11.4rem;padding-top:.65rem;display:grid;place-items:center;background:var(--teal);border:.75rem solid white;box-shadow:0 .4rem 1.5rem #12343214;border-radius:50%;color:white;font-size:5.3rem;letter-spacing:-.08rem}
-.stage::before{content:'';position:absolute;top:calc(var(--y) + 6.7rem);bottom:49.65rem;left:calc(50% - .1rem);border-left:.2rem dashed #b5d7ce}
+.stop{position:absolute;top:var(--y);left:50%;translate:-50% -50%;width:11.4rem;height:11.4rem;padding-top:.65rem;display:grid;place-items:center;background:var(--blue);border:.75rem solid white;box-shadow:0 .4rem 1.5rem #14305618;border-radius:50%;color:white;font-size:5.3rem;letter-spacing:-.08rem}
+.stage:last-child .stop{background:var(--teal)}
+.stage::before{content:'';position:absolute;top:calc(var(--y) + 6.7rem);bottom:49.65rem;left:calc(50% - .1rem);border-left:.2rem dashed #afc9e0}
 .copy{position:absolute;top:61.1rem;width:100%}
-.stage+.stage .copy{border-left:.15rem solid #d7e5e5}
+.stage+.stage .copy{border-left:.15rem solid var(--rail)}
 .copy h2{font-size:3.55rem;font-weight:765;letter-spacing:-.06rem;line-height:1.3;margin-bottom:1.75rem}
 .copy p{font-size:2.5rem;line-height:1.68;font-weight:435;color:var(--muted)}
-footer{position:absolute;left:8.4rem;right:8.4rem;bottom:4.8rem;border-top:.17rem solid var(--rail);display:flex;align-items:center;justify-content:space-between;min-height:10.3rem;padding-top:2.7rem}
-footer h2{font-weight:670;font-size:2.65rem;padding-right:4.9rem;border-right:.17rem solid #c7d9d6}
+footer{position:absolute;left:8.4rem;right:8.4rem;bottom:4.8rem;background:var(--pale);border-left:1rem solid var(--ink);display:flex;align-items:center;justify-content:space-between;min-height:10.3rem;padding:0 3.6rem 0 2.9rem}
+footer h2{font-weight:670;font-size:2.65rem;padding-right:4.9rem;border-right:.17rem solid #c6d6e7}
 footer p{font-size:2.35rem;font-weight:465;display:flex;align-items:center;color:var(--muted);gap:1.15rem}
-footer svg{height:3.55rem;width:3.55rem;color:#44887a}
+footer svg{height:3.55rem;width:3.55rem;color:#3a72a8}
+footer p:nth-of-type(2) svg{color:#299c94}
+footer p:nth-of-type(3) svg{color:#ba3f32}
 </style>
 </head>
 <body>
@@ -63,28 +67,28 @@ footer svg{height:3.55rem;width:3.55rem;color:#44887a}
 </header>
 <svg class="road" viewBox="0 0 1920 1080" aria-hidden="true">
   <defs>
-    <linearGradient id="lane" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#53b8ad"/><stop offset="1" stop-color="#009577"/></linearGradient>
-    <linearGradient id="shade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ddf5ef"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <linearGradient id="lane" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#5082bf"/><stop offset=".48" stop-color="#5082bf"/><stop offset="1" stop-color="#17a398"/></linearGradient>
+    <linearGradient id="shade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e2ecf8"/><stop offset="1" stop-color="#fff"/></linearGradient>
     <path id="route" d="M-70 598 C72 598 145 518 300 518 S585 486 740 486 S1025 450.8 1180 450.8 S1465 422 1620 422 S1820 343 1990 343"/>
   </defs>
   <path d="M-70 598 C72 598 145 518 300 518 S585 486 740 486 S1025 450.8 1180 450.8 S1465 422 1620 422 S1820 343 1990 343 V615H-70Z" fill="url(#shade)"/>
   <g fill="none">
-    <use href="#route" stroke="#e1f5f0" stroke-width="66"/>
-    <use href="#route" stroke="#bcdcd7" stroke-width="46"/>
+    <use href="#route" stroke="#e6f1fa" stroke-width="66"/>
+    <use href="#route" stroke="#bed1e3" stroke-width="46"/>
     <use id="trail" href="#route" stroke="url(#lane)" stroke-width="46"/>
     <use href="#route" stroke="white" opacity=".92" stroke-dasharray="23 16" stroke-width="3.5"/>
   </g>
   <g id="car">
-    <rect x="-48" y="-17" width="104" height="49" rx="18" fill="#075449" opacity=".38"/>
+    <rect x="-48" y="-17" width="104" height="49" rx="18" fill="#143056" opacity=".38"/>
     <rect x="-39" y="-26" width="21" height="53" rx="5" fill="#1d354c"/><rect x="19" y="-26" width="21" height="53" rx="5" fill="#1d354c"/>
-    <rect x="9" y="-31" width="8" height="62" rx="4" fill="#fb8e10"/>
-    <path d="M-51-15Q-48-25-31-25H20Q52-25 54-13L54 13Q52 25 20 25H-31Q-48 25-51 15Z" fill="#ffac0c" stroke="#fff" stroke-width="2"/>
+    <rect x="9" y="-31" width="8" height="62" rx="4" fill="#cf8205"/>
+    <path d="M-51-15Q-48-25-31-25H20Q52-25 54-13L54 13Q52 25 20 25H-31Q-48 25-51 15Z" fill="#eba208" stroke="#fff" stroke-width="2"/>
     <path d="M-42-16Q-43-21-26-21H13L28-16Q33 0 28 16L13 21H-26Q-43 21-42 16Z" fill="#153953"/>
-    <rect x="-28" y="-15" width="39" height="30" rx="6" fill="#ffca33"/>
+    <rect x="-28" y="-15" width="39" height="30" rx="6" fill="#ffd257"/>
     <path d="M-18-1h9l-4 9L2-3H-7l4-8Z" fill="white"/>
-    <path d="M17-17 26-14Q30-4 26 11Z" fill="#87ddd4"/>
+    <path d="M17-17 26-14Q30-4 26 11Z" fill="#7ecfec"/>
     <path d="M47-17 50-9M47 17 50 9" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
-    <path d="M-49-14v7m0 21V7" stroke="#e94522" stroke-linecap="round" stroke-width="6"/>
+    <path d="M-49-14v7m0 21V7" stroke="#ba3f32" stroke-linecap="round" stroke-width="6"/>
   </g>
 </svg>
 <section class="plan" aria-label="季度桩效目标与行动计划">
@@ -175,7 +179,7 @@ footer svg{height:3.55rem;width:3.55rem;color:#44887a}
     effects.push(ms=>{
       const phase=clamp((ms-Q[i]+200)/1150),pulse=Math.sin(Math.PI*phase)**2;
       node.style.scale=1+.09*pulse;
-      node.style.backgroundColor=ms<Q[i]-130?'#608580':'';
+      node.style.backgroundColor=ms<Q[i]-130?'#6885a3':'';
       target.style.scale=1+.06*pulse;
       target.style.translate='0 '+(-.7*pulse)+'rem';
     });
