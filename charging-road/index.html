@@ -13,78 +13,67 @@ li{list-style:none}
 .slide{position:relative;isolation:isolate;overflow:hidden;background:white;width:192rem;height:108rem}
 .n{font:700 1em/1 var(--number);font-variant-numeric:tabular-nums}
 @media print{@page{size:16in 9in;margin:0}:root{font-size:8px}body{display:block;width:16in;height:9in;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
-:root{--deep:#103c3b;--green:#008365;--teal:#00a77e}
-.slide{color:var(--deep)}
-header{margin:4.8rem 7.5rem 0;display:flex;align-items:center;justify-content:space-between;height:14.4rem}
-h1{display:flex;align-items:center;font-size:6.5rem;font-weight:840;gap:1.55rem;line-height:1.35;letter-spacing:-.1rem}
-h1 .n{color:var(--green);font-size:7.5rem;letter-spacing:-.18rem;padding-top:.77rem}
-.title p{font-size:2.83rem;line-height:1.45;font-weight:490;margin-top:.85rem}
-.title strong{color:var(--green);font-weight:810;display:inline-block;box-shadow:inset 0 -.5em #c1f8de}
-.goal{position:relative}
-.goal h2{font-weight:790;font-size:3.35rem;line-height:1.25;margin-bottom:1.1rem}
-.goal+.goal{border-left:.2rem solid #c8e1db;padding-left:6rem}
-.goal>div{font-size:7.9rem;display:flex;align-items:baseline;gap:1.8rem;letter-spacing:-.2rem}
-.goal>div>span{font-size:.8em;color:#264b49}
-.goal svg{width:5.3rem;height:3.25rem;color:#5f9989;align-self:center;margin-top:-.6rem}
-.goal small{font-size:.6em;font-weight:500;padding-left:.3rem}
-.goal b{color:var(--green);min-width:1.7em}
-.goal:last-child b{color:#e95e0c;min-width:2.07em}
-.road{width:192rem;height:67rem;position:absolute;left:0;top:21rem}
-.stage{position:absolute;top:21rem;height:67rem;width:44rem;left:calc(8rem + 44rem * var(--i));text-align:center}
-.stop{position:absolute;top:var(--y);left:50%;width:17.4rem;height:17.4rem;display:grid;place-items:center;border-radius:50%;background:white;box-shadow:0 .65rem 1.7rem #04473829;translate:-50% -50%;z-index:1}
-.stop span{color:white;display:grid;place-items:center;letter-spacing:-.16rem;border-radius:50%;font-size:8.3rem;padding-top:1.05rem;width:15.4rem;height:15.4rem;background:var(--color)}
-.target{position:absolute;display:flex;align-items:baseline;justify-content:center;gap:1.45rem;width:100%;font-size:3.05rem;font-weight:735;line-height:1.35}
-.target .n{font-size:8.2rem;color:var(--color);letter-spacing:-.24rem}
-.high .target{top:2.35rem}.low .target{bottom:1.9rem}
-.target:before{content:'';position:absolute;height:4.1rem;width:.35rem;left:calc(50% - .175rem);background:var(--color);border-radius:.3rem}
-.high .target:before{top:8.15rem}.low .target:before{bottom:9.1rem}
-.copy{position:absolute;width:100%}
-.high .copy{top:34.2rem}.low .copy{top:2.85rem}
-.copy h2{font-size:4.4rem;line-height:1.27;font-weight:845;margin:0 auto 1.35rem;color:var(--color);width:max-content;position:relative;padding-inline:.12em}
-.copy h2::after{content:'';position:absolute;z-index:-1;inset:auto 0 .02em;height:.3em;background:currentColor;opacity:.13;transform-origin:left;transform:scaleX(var(--mark,1))}
-.copy p{font-size:2.47rem;line-height:1.6;font-weight:440;color:#2a4948}
-.copy strong{font-weight:690;color:#103f3e}
-footer{position:absolute;bottom:4.65rem;left:7.5rem;right:7.5rem;display:flex;align-items:center;justify-content:space-between;background:#e9faf4;border-radius:2rem;height:11.4rem;padding:0 4.2rem}
-footer h2{font-size:3rem;color:#00684f}
-footer p{font-size:2.4rem;display:flex;align-items:center;font-weight:550;gap:1.25rem}
-footer b{background:#0d946e;color:white;font-size:2.32rem!important;border-radius:100%;width:4.5rem;height:4.5rem;display:grid;place-items:center;padding-top:.35rem}
+:root{--ink:#122f36;--teal:#008166;--muted:#485e65;--rail:#d8e5e5}
+.slide{color:var(--ink)}
+header{position:absolute;top:5.35rem;left:8.4rem;right:8.4rem;display:grid;grid-template-columns:1fr 35.6rem 39rem;align-items:center;padding-bottom:3.85rem;border-bottom:.16rem solid var(--rail)}
+h1{font-size:6.85rem;font-weight:820;line-height:1.27;letter-spacing:-.19rem}
+h1 .n{font-size:7.7rem;color:var(--teal);letter-spacing:-.23rem;margin-right:1.95rem;vertical-align:-.2rem}
+.intro p{margin-top:1.45rem;font-size:2.9rem;font-weight:465;line-height:1.46;color:#3a545a}
+.goal{height:13.1rem;padding-left:5.3rem;border-left:.17rem solid var(--rail);display:flex;flex-direction:column;gap:1.85rem;justify-content:center}
+.goal h2{font-size:2.63rem;font-weight:650;line-height:1.35;display:flex;align-items:baseline;gap:1.3rem}
+.goal h2 span{font-weight:450;font-size:2.06rem;color:#536c71}
+.goal .value{display:flex;align-items:baseline;gap:1.6rem;font-size:7.85rem;color:var(--teal);letter-spacing:-.15rem;line-height:.94}
+.value>span{color:#63777b;font-size:.64em;font-weight:500}
+.value svg{width:4.8rem;height:2.8rem;align-self:center;color:#80a29d;margin-top:.45rem}
+.value b{font-weight:700;white-space:nowrap}
+.value small{font-weight:550;font-size:.63em;padding-left:.35rem}
+.road{position:absolute;left:0;top:0;width:192rem;height:108rem;pointer-events:none}
+.plan{position:absolute;inset:0 8rem;display:grid;grid-template-columns:repeat(4,1fr)}
+.stage{position:relative;text-align:center}
+.target{position:absolute;top:calc(var(--y) - 13.1rem);display:flex;justify-content:center;align-items:baseline;gap:1rem;width:100%;font-size:2.35rem;font-weight:510;line-height:1;color:var(--muted)}
+.target span{font-size:4.75rem;letter-spacing:-.1rem;color:var(--ink)}
+.stage:last-child .target span{color:var(--teal)}
+.stop{position:absolute;top:var(--y);left:50%;translate:-50% -50%;width:11.4rem;height:11.4rem;padding-top:.65rem;display:grid;place-items:center;background:var(--teal);border:.75rem solid white;box-shadow:0 .4rem 1.5rem #12343214;border-radius:50%;color:white;font-size:5.3rem;letter-spacing:-.08rem}
+.stage::before{content:'';position:absolute;top:calc(var(--y) + 6.7rem);bottom:49.65rem;left:calc(50% - .1rem);border-left:.2rem dashed #b5d7ce}
+.copy{position:absolute;top:61.1rem;width:100%}
+.stage+.stage .copy{border-left:.15rem solid #d7e5e5}
+.copy h2{font-size:3.55rem;font-weight:765;letter-spacing:-.06rem;line-height:1.3;margin-bottom:1.75rem}
+.copy p{font-size:2.5rem;line-height:1.68;font-weight:435;color:var(--muted)}
+footer{position:absolute;left:8.4rem;right:8.4rem;bottom:4.8rem;border-top:.17rem solid var(--rail);display:flex;align-items:center;justify-content:space-between;min-height:10.3rem;padding-top:2.7rem}
+footer h2{font-weight:670;font-size:2.65rem;padding-right:4.9rem;border-right:.17rem solid #c7d9d6}
+footer p{font-size:2.35rem;font-weight:465;display:flex;align-items:center;color:var(--muted);gap:1.15rem}
+footer svg{height:3.55rem;width:3.55rem;color:#44887a}
 </style>
 </head>
 <body>
 <main class="slide">
 <header>
-<div class="title"><h1><span class="n">2027</span>智能定价路线图</h1>
-<p>所有场站接入智能定价，推动<strong data-in="150 700 pop 0.3">度均收益与桩效双提升</strong>。</p></div>
-<div class="goal"><h2>桩效目标</h2><div class="n"><span>220</span><svg viewBox="0 0 47 29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14.5h40M31 3l12 11.5L31 26"/></svg><b data-in="60 700 pop" data-value="150 220 1250">280</b></div></div>
-<div class="goal"><h2>人均用时目标</h2><div class="n"><span>12<small>h</small></span><svg viewBox="0 0 47 29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14.5h40M31 3l12 11.5L31 26"/></svg><b data-in="180 760 pop"><span data-value="210 12 1250">0.5</span><small>h</small></b></div></div></header>
-<svg class="road" viewBox="0 0 1920 670" aria-hidden="true">
+  <div class="intro">
+    <h1><span class="n">2027</span>智能定价规划</h1>
+    <p>所有场站按供需动态调价，推动度均收益与桩效双提升。</p>
+  </div>
+  <div class="goal">
+    <h2>桩效增长目标<span>Q4 较 Q1</span></h2>
+    <div class="n value"><b data-in="50 730 up 0.4">+<span data-value="150 0 1250">27.3</span>%</b></div>
+  </div>
+  <div class="goal">
+    <h2>人均用时目标</h2>
+    <div class="n value"><span>12<small>h</small></span><svg viewBox="0 0 47 29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14.5h40M31 3l12 11.5L31 26"/></svg><b data-in="140 730 up 0.4"><span data-value="150 12 1250">0.5</span><small>h</small></b></div>
+  </div>
+</header>
+<svg class="road" viewBox="0 0 1920 1080" aria-hidden="true">
   <defs>
-    <mask id="dashes"><rect width="1920" height="670" fill="white"/><g fill="black"><circle cx="520" cy="335" r="39"/><circle cx="960" cy="335" r="39"/><circle cx="1400" cy="335" r="39"/></g></mask>
-    <g id="tree">
-      <ellipse cx="7" cy="10" rx="24" ry="23" fill="#d7f3df"/>
-      <circle r="22" fill="#30bc8e"/><circle r="18" cx="-3" cy="-4" fill="#79dfa2"/><ellipse rx="8" ry="5" cx="-7" cy="-8" fill="#b6f2ab" transform="rotate(-35 -7 -8)"/>
-    </g>
-    <g id="grove"><use href="#tree"/><use href="#tree" transform="translate(31 17) scale(.74)"/><use href="#tree" transform="translate(-11 29) scale(.55)"/></g>
-    <g id="flower"><path d="M0 8V-8M-8 0H8" stroke="#ffa92d" stroke-width="5.5" stroke-linecap="round"/></g>
-    <linearGradient id="lane"><stop stop-color="#1394bf"/><stop offset=".31" stop-color="#11afa2"/><stop offset=".75" stop-color="#00a58a"/><stop offset="1" stop-color="#0a9867"/></linearGradient>
+    <linearGradient id="lane" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#53b8ad"/><stop offset="1" stop-color="#009577"/></linearGradient>
+    <linearGradient id="shade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ddf5ef"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <path id="route" d="M-70 598 C72 598 145 518 300 518 S585 486 740 486 S1025 450.8 1180 450.8 S1465 422 1620 422 S1820 343 1990 343"/>
   </defs>
-  <path d="M-60 355C60 355 130 220 300 220S570 450 740 450S1010 220 1180 220S1450 450 1620 450S1860 315 1980 315" fill="none" stroke="#def8ee" stroke-width="112"/>
-  <path d="M-60 355C60 355 130 220 300 220S570 450 740 450S1010 220 1180 220S1450 450 1620 450S1860 315 1980 315" fill="none" stroke="#b9e2da" stroke-width="77"/>
-  <path id="trail" d="M-60 355C60 355 130 220 300 220S570 450 740 450S1010 220 1180 220S1450 450 1620 450S1860 315 1980 315" fill="none" stroke="url(#lane)" stroke-width="77"/>
-  <path d="M-60 355C60 355 130 220 300 220S570 450 740 450S1010 220 1180 220S1450 450 1620 450S1860 315 1980 315" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="25 19" mask="url(#dashes)"/>
-  <g fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M-18-13-6 0-18 13M1-13 13 0 1 13" transform="translate(520 335) rotate(40)"/>
-    <path d="M-18-13-6 0-18 13M1-13 13 0 1 13" transform="translate(960 335) rotate(-40)"/>
-    <path d="M-18-13-6 0-18 13M1-13 13 0 1 13" transform="translate(1400 335) rotate(40)"/>
+  <path d="M-70 598 C72 598 145 518 300 518 S585 486 740 486 S1025 450.8 1180 450.8 S1465 422 1620 422 S1820 343 1990 343 V615H-70Z" fill="url(#shade)"/>
+  <g fill="none">
+    <use href="#route" stroke="#e1f5f0" stroke-width="66"/>
+    <use href="#route" stroke="#bcdcd7" stroke-width="46"/>
+    <use id="trail" href="#route" stroke="url(#lane)" stroke-width="46"/>
+    <use href="#route" stroke="white" opacity=".92" stroke-dasharray="23 16" stroke-width="3.5"/>
   </g>
-  <use href="#grove" transform="translate(88 162) scale(1.15)"/>
-  <use href="#grove" transform="translate(556 492) scale(.82)"/>
-  <use href="#grove" transform="translate(966 172) scale(.74)"/>
-  <use href="#grove" transform="translate(1406 502) scale(.73)"/>
-  <use href="#grove" transform="translate(1851 224) scale(.73)"/>
-  <use href="#flower" transform="translate(129 114)"/><use href="#flower" transform="translate(469 146)"/>
-  <use href="#flower" transform="translate(926 558)"/><use href="#flower" transform="translate(1352 121)"/>
-  <use href="#flower" transform="translate(1807 555)"/>
   <g id="car">
     <rect x="-48" y="-17" width="104" height="49" rx="18" fill="#075449" opacity=".38"/>
     <rect x="-39" y="-26" width="21" height="53" rx="5" fill="#1d354c"/><rect x="19" y="-26" width="21" height="53" rx="5" fill="#1d354c"/>
@@ -98,27 +87,34 @@ footer b{background:#0d946e;color:white;font-size:2.32rem!important;border-radiu
     <path d="M-49-14v7m0 21V7" stroke="#e94522" stroke-linecap="round" stroke-width="6"/>
   </g>
 </svg>
-<article class="stage high" style="--i:0;--color:#1470d4;--y:22rem">
-  <div class="target">桩效目标<span class="n" data-value="100 0 1000">220</span></div>
-  <div class="stop"><span class="n">Q1</span></div>
-  <div class="copy"><h2>加快电价配置</h2><p data-step="0">按月采购电网基础电价，<br>缩短抓取和设置时间。<br>确保月初按时切换电价，<br>避免电价倒挂造成资金损失。</p></div>
-</article>
-<article class="stage low" style="--i:1;--color:#e36315;--y:45rem">
-  <div class="target">桩效目标<span class="n" data-value="220 0 1000">240</span></div>
-  <div class="stop"><span class="n">Q2</span></div>
-  <div class="copy"><h2>精细定价试点</h2><p data-step="1">在<strong>杭州、上海、深圳</strong>绘制场站画像，<br>按供需和竞争力分组匹配策略。<br>按战区、城市、区块分层测试<br><strong>动态定价策略 3.0</strong>，选定各城策略。</p></div>
-</article>
-<article class="stage high" style="--i:2;--color:#7151cb;--y:22rem">
-  <div class="target">桩效目标<span class="n" data-value="340 0 1000">262</span></div>
-  <div class="stop"><span class="n">Q3</span></div>
-  <div class="copy"><h2>全国分批推广</h2><p data-step="2">AI 实时跟踪竞品站价格和利用率，<br>动态调整单站价格。<br>先在<strong>每个战区 1 座核心城市</strong>落地，<br>再覆盖二线城市，最后推向全国。</p></div>
-</article>
-<article class="stage low" style="--i:3;--color:#00845d;--y:45rem">
-  <div class="target">桩效目标<span class="n" data-value="460 0 1000">280</span></div>
-  <div class="stop"><span class="n">Q4</span></div>
-  <div class="copy"><h2>全面接入 AI 定价</h2><p data-step="3">AI 根据各站供需与竞争情况<br>动态调价，保障分层策略稳定运行。<br>由<strong>运营人员审核</strong>单站调价方案，<br>确保各站定价合理。</p></div>
-</article>
-<footer data-in="6970 650 up 0.24"><h2>所需支持</h2><p><b class="n">01</b>每月采购电网基础电价</p><p><b class="n">02</b>实时获取周边竞品站价格及利用率</p><p><b class="n">03</b>浩瀚能源管理系统接入 AI</p></footer>
+<section class="plan" aria-label="季度桩效目标与行动计划">
+  <article class="stage" style="--y:51.8rem">
+    <div class="stop n">Q1</div>
+    <div class="target">桩效<span class="n">220</span></div>
+    <div class="copy"><h2>加快电价配置</h2><p>按月采购电网基础电价，<br>缩短电价抓取和设置时间。<br>确保月初及时切换电价，<br>避免电价倒挂造成资金损失。</p></div>
+  </article>
+  <article class="stage" style="--y:48.6rem">
+    <div class="stop n">Q2</div>
+    <div class="target">桩效<span class="n">240</span></div>
+    <div class="copy"><h2>试点分层定价</h2><p>在杭州、上海、深圳试点，<br>按供需和竞争力绘制场站画像。<br>分战区、城市、区块测试<br>定价策略 3.0，选出各城最优方案。</p></div>
+  </article>
+  <article class="stage" style="--y:45.08rem">
+    <div class="stop n">Q3</div>
+    <div class="target">桩效<span class="n">262</span></div>
+    <div class="copy"><h2>分批推广至全国</h2><p>AI 实时跟踪竞品价格和利用率，<br>按竞争变化调整单站价格。<br>从每个战区 1 座核心城市起步，<br>再覆盖二线城市，逐步推向全国。</p></div>
+  </article>
+  <article class="stage" style="--y:42.2rem">
+    <div class="stop n">Q4</div>
+    <div class="target">桩效<span class="n">280</span></div>
+    <div class="copy"><h2>全面接入 AI 定价</h2><p>AI 根据供需与周边竞争情况，<br>为各站生成调价方案。<br>运营人员审核价格是否合理，<br>确保分层定价策略稳定运行。</p></div>
+  </article>
+</section>
+<footer>
+  <h2>所需支持</h2>
+  <p><svg viewBox="0 0 36 36" stroke="currentColor" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6l7 30M15 3 8 33M4 12h28l-10-5h-8Zm-2 9h32l-10-5H12ZM10 30l15-9m-14 0 15 9M5 12v3m26-3v3M4 21v3m28-3v3"/></svg>每月采购电网基础电价</p>
+  <p><svg viewBox="0 0 36 36" stroke="currentColor" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 14c0 8-12 19-12 19S6 22 6 14a12 12 0 1 1 24 0Z"/><path d="M13 17v-4m5 4V9m5 8v-6"/></svg>实时获取周边竞品站价格和利用率</p>
+  <p><svg viewBox="0 0 36 36" stroke="currentColor" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="22" height="22" rx="4"/><path d="M12 3v4m6-4v4m6-4v4M12 29v4m6-4v4m6-4v4M3 12h4m-4 6h4m-4 6h4m22-12h4m-4 6h4m-4 6h4M12 22l4-9 4 9m-6-3h4m6-6v9"/></svg>浩瀚能源管理系统接入 AI</p>
+</footer>
 </main>
 <style>
 .show-controls{position:fixed;bottom:1.2rem;right:1.5rem;display:flex;gap:3px;padding:4px;background:#0a1c36ed;border-radius:25px;opacity:0;transition:opacity .23s;z-index:50}
@@ -143,24 +139,12 @@ footer b{background:#0d946e;color:white;font-size:2.32rem!important;border-radiu
       if(f===last)return;
       last=f;
       let k=ease(f);
-      if(type==='right'||type==='down'){
-        k=f*f*(3-2*f);
-        s.clipPath=type==='right'?'inset(0 '+(100-k*100)+'% 0 0)':'inset(0 0 '+(100-k*100)+'% 0)';
-      }else if(type==='bar'){
-        s.transformOrigin='bottom';s.transform='scaleY('+k+')';
-      }else{
-        s.opacity=opacity+(1-opacity)*k;
-        if(type==='up')s.translate='0 '+(1-k)*1.7+'rem';
-        else if(type==='pop')s.scale=1-.16*(1-k)+.055*Math.sin(f*Math.PI);
-        else if(type==='left')s.translate=-(1-k)*3+'rem 0';
-      }
+      s.opacity=opacity+(1-opacity)*k;
+      if(type==='up')s.translate='0 '+(1-k)*1.05+'rem';
     });
   }
   function counter(el,at,from=0,duration=1300){
     const val=el.textContent.trim(),to=parseFloat(val),n=(val.split('.')[1]||'').length;
-    if([220,240,262,280].includes(to)){from=220;at=150;duration=1250}
-    if(to===27.3){at=150;duration=1250}
-    if(to===0.5){from=12;at=150;duration=1250}
     let last;
     effects.push(time=>{
       const x=clamp((time-at)/duration),v=x===1?val:(from+(to-from)*ease(x)).toFixed(n);
@@ -169,43 +153,31 @@ footer b{background:#0d946e;color:white;font-size:2.32rem!important;border-radiu
   }
   all('[data-in]').forEach(el=>{const [at,d,mode,op]=el.dataset.in.split(' ');enter(el,+at,+d||600,mode,+op||0)});
   all('[data-value]').forEach(el=>counter(el,...el.dataset.value.split(' ').map(Number)));
-  all('[data-step]').forEach(el=>enter(el,Q[+el.dataset.step],650,'up',.15));
-  function stroke(el,at,duration){
-    const len=el.getTotalLength();
-    el.style.strokeDasharray=len;
-    effects.push(now=>el.style.strokeDashoffset=len*(1-clamp((now-at)/duration)));
-  }
-  const highlight=get('.intro strong,.title strong,.abstract strong');
-  if(highlight){
-    const shade=get('.agenda')?'#ffe4c9':get('.road')?'#c1f8de':get('.wheel')?'#e5deff':'#d9ebff';
-    Object.assign(highlight.style,{display:'inline-block',boxShadow:'none',backgroundImage:'linear-gradient('+shade+','+shade+')',backgroundPosition:'left 86%',backgroundRepeat:'no-repeat',transformOrigin:'left center'});
-    effects.push(ms=>{const p=clamp((ms-300)/1120);highlight.style.backgroundSize=ease(p)*100+'% 38%';highlight.style.scale=1+.06*Math.sin(Math.PI*p)});
-  }
-  const route=get('#trail'),car=get('#car'),L=route.getTotalLength();
-  route.style.strokeDasharray=L;
+  const route=get('#route'),trail=get('#trail'),car=get('#car'),L=route.getTotalLength();
+  trail.style.strokeDasharray=L;
   const distance=x=>{
     let a=0,b=L;
     for(let j=0;j<17;j++){const mid=(a+b)/2;if(route.getPointAtLength(mid).x<x)a=mid;else b=mid}
     return (a+b)/2;
   };
-  const times=[0,800,1740,3260,4780,6300,7500,D],positions=[-54,-54,300,740,1180,1620,1844,1844].map(distance);
+  const times=[0,800,1740,3260,4780,6300,7500,D],positions=[-54,-54,300,740,1180,1620,1826,1826].map(distance);
   effects.push(ms=>{
     let i=Math.max(0,times.findLastIndex(a=>a<ms)),f=clamp((ms-times[i])/(times[i+1]-times[i]));
     const d=positions[i]+(positions[i+1]-positions[i])*(.6*f+.4*f*f*(3-2*f));
     const p=route.getPointAtLength(d),q=route.getPointAtLength(d+2);
-    car.setAttribute('transform','translate('+p.x+' '+p.y+') rotate('+(Math.atan2(q.y-p.y,q.x-p.x)*180/Math.PI)+')');
-    route.style.strokeDashoffset=L-d;
+    car.setAttribute('transform','translate('+p.x+' '+p.y+') rotate('+(Math.atan2(q.y-p.y,q.x-p.x)*180/Math.PI)+') scale(.87)');
+    trail.style.strokeDashoffset=L-d-(L-d)*ease(clamp((ms-7380)/420));
   });
-  all('.stop').forEach((el,i)=>{
-    const num=all('.target .n')[i],heading=all('.copy h2')[i];
-    enter(el.firstElementChild,Q[i]-180,480,'fade',.72);
-    enter(heading,Q[i]-100,480,'fade',.7);
+  all('.stage').forEach((stage,i)=>{
+    const node=stage.querySelector('.stop'),target=stage.querySelector('.target'),copy=stage.querySelector('.copy');
+    enter(copy,Q[i],520,'up',.48);
+    enter(target,Q[i]-210,460,'fade',.6);
     effects.push(ms=>{
-      const k=Math.sin(Math.PI*clamp((ms-Q[i]+180)/1000));
-      el.style.scale=1+k*.105;
-      num.style.scale=1+k*.115;
-      heading.style.scale=1+k*.07;
-      heading.style.setProperty('--mark',ease(clamp((ms-Q[i])/560)));
+      const phase=clamp((ms-Q[i]+200)/1150),pulse=Math.sin(Math.PI*phase)**2;
+      node.style.scale=1+.09*pulse;
+      node.style.backgroundColor=ms<Q[i]-130?'#608580':'';
+      target.style.scale=1+.06*pulse;
+      target.style.translate='0 '+(-.7*pulse)+'rem';
     });
   });
   function draw(time){
