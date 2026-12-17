@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 智能定价 · C-充电公路</title>
+<style>
+*{box-sizing:border-box}
+:root{font-size:min(.5208333333vw,.9259259259vh);--number:"Bahnschrift","DIN Alternate","Segoe UI",sans-serif}
+body{background:#edf1f6;color:#14263b;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;display:grid;place-items:center;height:100vh;margin:0;-webkit-text-size-adjust:100%}
+h1,h2,h3,p,ul,figure,li,ol{margin:0;padding:0}
+svg{display:block;flex:none}
+li{list-style:none}
+.slide{position:relative;isolation:isolate;overflow:hidden;background:white;width:192rem;height:108rem}
+.n{font:700 1em/1 var(--number);font-variant-numeric:tabular-nums}
+@media print{@page{size:16in 9in;margin:0}:root{font-size:8px}body{display:block;width:16in;height:9in;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+:root{--deep:#103c3b;--green:#008365;--teal:#00a77e}
+.slide{color:var(--deep)}
+header{margin:4.8rem 7.5rem 0;display:flex;align-items:center;justify-content:space-between;height:14.4rem}
+h1{display:flex;align-items:center;font-size:5.7rem;font-weight:810;gap:1.55rem;line-height:1.35;letter-spacing:-.1rem}
+h1 .n{color:var(--green);font-size:6.55rem;letter-spacing:-.18rem;padding-top:.77rem}
+.title p{font-size:2.66rem;line-height:1.5;font-weight:450;margin-top:1.3rem}
+.title strong{color:var(--green);font-weight:770;display:inline-block;box-shadow:inset 0 -.5em #c1f8de}
+.goal{position:relative}
+.goal h2{font-weight:640;font-size:2.6rem;line-height:1.35;margin-bottom:1.4rem}
+.goal+.goal{border-left:.2rem solid #c8e1db;padding-left:6.8rem}
+.goal>div{font-size:6.6rem;display:flex;align-items:center;gap:1.65rem;letter-spacing:-.15rem}
+.goal svg{width:4.4rem;height:2.7rem;color:#77a898;margin-top:-.6rem}
+.goal small{font-size:.6em;font-weight:500;padding-left:.3rem}
+.goal b{color:var(--green);min-width:1.7em}
+.goal:last-child b{color:#ed681a;min-width:1.93em}
+.road{width:192rem;height:67rem;position:absolute;left:0;top:21rem}
+.stage{position:absolute;top:21rem;height:67rem;width:44rem;left:calc(8rem + 44rem * var(--i));text-align:center}
+.stop{position:absolute;top:var(--y);left:15.7rem;width:12.6rem;height:12.6rem;display:grid;place-items:center;border-radius:50%;background:white;box-shadow:0 .65rem 1.7rem #04473829;translate:0 -50%}
+.stop span{color:white;display:grid;place-items:center;letter-spacing:-.1rem;border-radius:50%;font-size:5.35rem;padding-top:.8rem;width:10.65rem;height:10.65rem;background:var(--color)}
+.target{position:absolute;display:flex;align-items:baseline;justify-content:center;gap:1.3rem;width:100%;font-size:2.6rem;font-weight:620;line-height:1.4}
+.target .n{font-size:6.85rem;color:var(--color);letter-spacing:-.2rem}
+.high .target{top:3.8rem}.low .target{bottom:3.6rem}
+.target:before{content:'';position:absolute;height:4rem;width:.3rem;left:calc(50% - .15rem);background:var(--color)}
+.high .target:before{top:7rem}.low .target:before{bottom:8.25rem}
+.copy{position:absolute;width:100%}
+.high .copy{top:35rem}.low .copy{top:3.9rem}
+.copy h2{font-size:3.4rem;line-height:1.3;font-weight:780;margin-bottom:1.5rem;color:var(--color)}
+.copy p{font-size:2.47rem;line-height:1.6;font-weight:440;color:#2a4948}
+.copy strong{font-weight:690;color:#103f3e}
+footer{position:absolute;bottom:4.65rem;left:7.5rem;right:7.5rem;display:flex;align-items:center;justify-content:space-between;background:#e9faf4;border-radius:2rem;height:11.4rem;padding:0 4.2rem}
+footer h2{font-size:3rem;color:#00684f}
+footer p{font-size:2.4rem;display:flex;align-items:center;font-weight:550;gap:1.25rem}
+footer b{background:#0d946e;color:white;font-size:2.32rem!important;border-radius:100%;width:4.5rem;height:4.5rem;display:grid;place-items:center;padding-top:.35rem}
+</style>
+</head>
+<body>
+<main class="slide">
+<header>
+<div class="title"><h1><span class="n">2027</span>智能定价路线图</h1>
+<p>所有场站接入智能定价，推动<strong data-in="150 700 pop 0.3">度均收益与桩效双提升</strong>。</p></div>
+<div class="goal"><h2>桩效目标</h2><div class="n"><span>220</span><svg viewBox="0 0 47 29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14.5h40M31 3l12 11.5L31 26"/></svg><b data-in="60 700 pop" data-value="150 220 1250">280</b></div></div>
+<div class="goal"><h2>人均用时目标</h2><div class="n"><span>12<small>h</small></span><svg viewBox="0 0 47 29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14.5h40M31 3l12 11.5L31 26"/></svg><b data-in="180 760 pop"><span data-value="210 12 1250">0.5</span><small>h</small></b></div></div></header>
+<svg class="road" viewBox="0 0 1920 670" aria-hidden="true">
+  <defs>
+    <mask id="dashes"><rect width="1920" height="670" fill="white"/><g fill="black"><circle cx="520" cy="335" r="39"/><circle cx="960" cy="335" r="39"/><circle cx="1400" cy="335" r="39"/></g></mask>
+    <g id="tree">
+      <ellipse cx="7" cy="10" rx="24" ry="23" fill="#d7f3df"/>
+      <circle r="22" fill="#30bc8e"/><circle r="18" cx="-3" cy="-4" fill="#79dfa2"/><ellipse rx="8" ry="5" cx="-7" cy="-8" fill="#b6f2ab" transform="rotate(-35 -7 -8)"/>
+    </g>
+    <g id="grove"><use href="#tree"/><use href="#tree" transform="translate(31 17) scale(.74)"/><use href="#tree" transform="translate(-11 29) scale(.55)"/></g>
+    <g id="flower"><path d="M0 8V-8M-8 0H8" stroke="#ffa92d" stroke-width="5.5" stroke-linecap="round"/></g>
+    <linearGradient id="lane"><stop stop-color="#1394bf"/><stop offset=".31" stop-color="#11afa2"/><stop offset=".75" stop-color="#00a58a"/><stop offset="1" stop-color="#0a9867"/></linearGradient>
+  </defs>
+  <path d="M-60 355C60 355 130 220 300 220S570 450 740 450S1010 220 1180 220S1450 450 1620 450S1860 315 1980 315" fill="none" stroke="#def8ee" stroke-width="112"/>
+  <path d="M-60 355C60 355 130 220 300 220S570 450 740 450S1010 220 1180 220S1450 450 1620 450S1860 315 1980 315" fill="none" stroke="#b9e2da" stroke-width="77"/>
+  <path id="trail" d="M-60 355C60 355 130 220 300 220S570 450 740 450S1010 220 1180 220S1450 450 1620 450S1860 315 1980 315" fill="none" stroke="url(#lane)" stroke-width="77"/>
+  <path d="M-60 355C60 355 130 220 300 220S570 450 740 450S1010 220 1180 220S1450 450 1620 450S1860 315 1980 315" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="25 19" mask="url(#dashes)"/>
+  <g fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-18-13-6 0-18 13M1-13 13 0 1 13" transform="translate(520 335) rotate(40)"/>
+    <path d="M-18-13-6 0-18 13M1-13 13 0 1 13" transform="translate(960 335) rotate(-40)"/>
+    <path d="M-18-13-6 0-18 13M1-13 13 0 1 13" transform="translate(1400 335) rotate(40)"/>
+  </g>
+  <use href="#grove" transform="translate(88 162) scale(1.15)"/>
+  <use href="#grove" transform="translate(556 492) scale(.82)"/>
+  <use href="#grove" transform="translate(966 172) scale(.74)"/>
+  <use href="#grove" transform="translate(1406 502) scale(.73)"/>
+  <use href="#grove" transform="translate(1851 224) scale(.73)"/>
+  <use href="#flower" transform="translate(163 111)"/><use href="#flower" transform="translate(460 146)"/>
+  <use href="#flower" transform="translate(913 563)"/><use href="#flower" transform="translate(1327 117)"/>
+  <use href="#flower" transform="translate(1792 555)"/>
+  <g id="car">
+    <rect x="-48" y="-17" width="104" height="49" rx="18" fill="#075449" opacity=".38"/>
+    <rect x="-39" y="-26" width="21" height="53" rx="5" fill="#1d354c"/><rect x="19" y="-26" width="21" height="53" rx="5" fill="#1d354c"/>
+    <rect x="9" y="-31" width="8" height="62" rx="4" fill="#fb8e10"/>
+    <path d="M-51-15Q-48-25-31-25H20Q52-25 54-13L54 13Q52 25 20 25H-31Q-48 25-51 15Z" fill="#ffac0c" stroke="#fff" stroke-width="2"/>
+    <path d="M-42-16Q-43-21-26-21H13L28-16Q33 0 28 16L13 21H-26Q-43 21-42 16Z" fill="#153953"/>
+    <rect x="-28" y="-15" width="39" height="30" rx="6" fill="#ffca33"/>
+    <path d="M-18-1h9l-4 9L2-3H-7l4-8Z" fill="white"/>
+    <path d="M17-17 26-14Q30-4 26 11Z" fill="#87ddd4"/>
+    <path d="M47-17 50-9M47 17 50 9" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-49-14v7m0 21V7" stroke="#e94522" stroke-linecap="round" stroke-width="6"/>
+  </g>
+</svg>
+<article class="stage high" style="--i:0;--color:#1470d4;--y:22rem">
+  <div class="target">桩效<span class="n" data-value="100 0 1000">220</span></div>
+  <div class="stop"><span class="n">Q1</span></div>
+  <div class="copy" data-step="0"><h2>加快电价配置</h2><p>按月采购电网基础电价，<br>缩短抓取和设置时间。<br>确保月初按时切换电价，<br>避免电价倒挂造成资金损失。</p></div>
+</article>
+<article class="stage low" style="--i:1;--color:#e36315;--y:45rem">
+  <div class="target">桩效<span class="n" data-value="220 0 1000">240</span></div>
+  <div class="stop"><span class="n">Q2</span></div>
+  <div class="copy" data-step="1"><h2>精细定价试点</h2><p>在<strong>杭州、上海、深圳</strong>绘制场站画像，<br>按供需和竞争力分组匹配策略。<br>按战区、城市、区块分层测试<br><strong>动态定价策略 3.0</strong>，选定各城策略。</p></div>
+</article>
+<article class="stage high" style="--i:2;--color:#7151cb;--y:22rem">
+  <div class="target">桩效<span class="n" data-value="340 0 1000">262</span></div>
+  <div class="stop"><span class="n">Q3</span></div>
+  <div class="copy" data-step="2"><h2>全国分批推广</h2><p>AI 实时跟踪竞品站价格和利用率，<br>动态调整单站价格。<br>先在<strong>每个战区 1 座核心城市</strong>落地，<br>再覆盖二线城市，最后推向全国。</p></div>
+</article>
+<article class="stage low" style="--i:3;--color:#00845d;--y:45rem">
+  <div class="target">桩效<span class="n" data-value="460 0 1000">280</span></div>
+  <div class="stop"><span class="n">Q4</span></div>
+  <div class="copy" data-step="3"><h2>全面接入 AI 定价</h2><p>AI 根据各站供需与竞争情况<br>动态调价，保障分层策略稳定运行。<br>由<strong>运营人员审核</strong>单站调价方案，<br>确保各站定价合理。</p></div>
+</article>
+<footer data-in="6970 650 up 0.24"><h2>所需支持</h2><p><b class="n">01</b>每月采购电网基础电价</p><p><b class="n">02</b>实时获取周边竞品站价格及利用率</p><p><b class="n">03</b>浩瀚能源管理系统接入 AI</p></footer>
+</main>
+<style>
+.show-controls{position:fixed;bottom:1.2rem;right:1.5rem;display:flex;gap:3px;padding:4px;background:#0a1c36ed;border-radius:25px;opacity:0;transition:opacity .23s;z-index:50}
+.show-controls.active,.show-controls:focus-within,.show-controls:hover{opacity:.96}
+.show-controls button{font:500 14px/1.25 "Microsoft YaHei",sans-serif;color:white;border:0;border-radius:18px;background:transparent;padding:7px 12px;cursor:pointer}
+.show-controls button:hover{background:#ffffff2b}
+@media print{.show-controls{display:none}}
+</style>
+<nav class="show-controls" aria-label="播放控制"><button id="play">暂停</button><button id="restart">重播</button><button id="end">看全页</button></nav>
+<script>
+(()=>{
+  const D=7950,Q=[1740,3260,4780,6300],clamp=x=>Math.min(1,Math.max(0,x)),ease=x=>1-(1-x)**3;
+  const all=s=>[...document.querySelectorAll(s)], get=s=>document.querySelector(s);
+  const panel=get('.show-controls'),play=get('#play'),embedded=window!==window.parent;
+  let t=0,begin=0,raf=0,running=false,hide;
+  const effects=[];
+  function enter(el,at,duration=600,type='up',opacity=0){
+    const s=el.style;
+    let last=-1;
+    effects.push(time=>{
+      const f=clamp((time-at)/duration);
+      if(f===last)return;
+      last=f;
+      let k=ease(f);
+      if(type==='right'||type==='down'){
+        k=f*f*(3-2*f);
+        s.clipPath=type==='right'?'inset(0 '+(100-k*100)+'% 0 0)':'inset(0 0 '+(100-k*100)+'% 0)';
+      }else if(type==='bar'){
+        s.transformOrigin='bottom';s.transform='scaleY('+k+')';
+      }else{
+        s.opacity=opacity+(1-opacity)*k;
+        if(type==='up')s.translate='0 '+(1-k)*1.7+'rem';
+        else if(type==='pop')s.scale=1-.16*(1-k)+.055*Math.sin(f*Math.PI);
+        else if(type==='left')s.translate=-(1-k)*3+'rem 0';
+      }
+    });
+  }
+  function counter(el,at,from=0,duration=1300){
+    const val=el.textContent.trim(),to=parseFloat(val),n=(val.split('.')[1]||'').length;
+    if([220,240,262,280].includes(to)){from=220;at=150;duration=1250}
+    if(to===27.3){at=150;duration=1250}
+    if(to===0.5){from=12;at=150;duration=1250}
+    let last;
+    effects.push(time=>{
+      const x=clamp((time-at)/duration),v=x===1?val:(from+(to-from)*ease(x)).toFixed(n);
+      if(v!==last){el.textContent=v;last=v}
+    });
+  }
+  all('[data-in]').forEach(el=>{const [at,d,mode,op]=el.dataset.in.split(' ');enter(el,+at,+d||600,mode,+op||0)});
+  all('[data-value]').forEach(el=>counter(el,...el.dataset.value.split(' ').map(Number)));
+  all('[data-step]').forEach(el=>enter(el,Q[+el.dataset.step],650,'up',.15));
+  function stroke(el,at,duration){
+    const len=el.getTotalLength();
+    el.style.strokeDasharray=len;
+    effects.push(now=>el.style.strokeDashoffset=len*(1-clamp((now-at)/duration)));
+  }
+  const highlight=get('.intro strong,.title strong,.abstract strong');
+  if(highlight){
+    const shade=get('.agenda')?'#ffe4c9':get('.road')?'#c1f8de':get('.wheel')?'#e5deff':'#d9ebff';
+    Object.assign(highlight.style,{display:'inline-block',boxShadow:'none',backgroundImage:'linear-gradient('+shade+','+shade+')',backgroundPosition:'left 86%',backgroundRepeat:'no-repeat',transformOrigin:'left center'});
+    effects.push(ms=>{const p=clamp((ms-300)/1120);highlight.style.backgroundSize=ease(p)*100+'% 38%';highlight.style.scale=1+.06*Math.sin(Math.PI*p)});
+  }
+  const route=get('#trail'),car=get('#car'),L=route.getTotalLength();
+  route.style.strokeDasharray=L;
+  const distance=x=>{
+    let a=0,b=L;
+    for(let j=0;j<17;j++){const mid=(a+b)/2;if(route.getPointAtLength(mid).x<x)a=mid;else b=mid}
+    return (a+b)/2;
+  };
+  const times=[0,800,1740,3260,4780,6300,7500,D],positions=[-54,-54,300,740,1180,1620,1844,1844].map(distance);
+  effects.push(ms=>{
+    let i=Math.max(0,times.findLastIndex(a=>a<ms)),f=clamp((ms-times[i])/(times[i+1]-times[i]));
+    const d=positions[i]+(positions[i+1]-positions[i])*(.6*f+.4*f*f*(3-2*f));
+    const p=route.getPointAtLength(d),q=route.getPointAtLength(d+2);
+    car.setAttribute('transform','translate('+p.x+' '+p.y+') rotate('+(Math.atan2(q.y-p.y,q.x-p.x)*180/Math.PI)+')');
+    route.style.strokeDashoffset=L-d;
+  });
+  all('.stop').forEach((el,i)=>{
+    const num=all('.target .n')[i];
+    enter(el.firstElementChild,Q[i]-150,500,'pop',.38);
+    effects.push(ms=>{
+      const k=Math.sin(Math.PI*clamp((ms-Q[i]+180)/1000));
+      el.style.scale=1+k*.16;
+      num.style.scale=1+k*.18;
+    });
+  });
+  function draw(time){
+    t=clamp(time/D)*D;
+    effects.forEach(fn=>fn(t));
+    if(t>=D)running=false;
+    const label=t>=D?'重播':running?'暂停':'继续';
+    if(play.textContent!==label)play.textContent=label;
+    if(!embedded)get('#restart').hidden=t>=D;
+  }
+  function tick(stamp){
+    if(!running)return;
+    draw(Math.max(t,stamp-begin));
+    if(running)raf=requestAnimationFrame(tick);
+  }
+  function set(time,on=false){
+    cancelAnimationFrame(raf);
+    running=on&&time<D;
+    draw(time);
+    if(running){begin=performance.now()-t;raf=requestAnimationFrame(tick)}
+  }
+  function toggle(){set(t>=D?0:t,!running)}
+  window.show={toggle,replay:()=>set(0,true),finish:()=>set(D),seek:f=>set(f*D),state:()=>({t,running,D})};
+  if(embedded){panel.hidden=true;panel.style.display='none';set(D)}
+  else{
+    function reveal(){panel.classList.add('active');clearTimeout(hide);hide=setTimeout(()=>panel.classList.remove('active'),1800)}
+    window.addEventListener('pointermove',reveal);
+    get('.slide').onclick=()=>{toggle();reveal()};
+    play.onclick=toggle;get('#restart').onclick=window.show.replay;get('#end').onclick=window.show.finish;
+    addEventListener('keydown',e=>{
+      if(e.code==='Space' && !e.target.closest('button')){e.preventDefault();toggle()}
+      if(e.code==='KeyR'||e.code==='Home')window.show.replay();
+      if(e.code==='End')window.show.finish();
+      if(e.code==='ArrowRight'||e.code==='ArrowLeft'){e.preventDefault();set(e.code==='ArrowRight'?([...Q,D].find(x=>x+820>t+50)+820||D):([0,...Q.map(x=>x+820)].reverse().find(x=>x<t-50)||0))}
+    });
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)set(D);else set(0,true)
+  }
+  let prior;
+  addEventListener('beforeprint',()=>{prior={t,running};set(D)});
+  addEventListener('afterprint',()=>{if(prior)set(prior.t,prior.running)});
+})();
+</script>
+</body>
+</html>

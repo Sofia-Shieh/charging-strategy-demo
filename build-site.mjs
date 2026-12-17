@@ -21,4 +21,7 @@ fs.writeFileSync(path.join(output, 'index.html'), standalone);
 fs.writeFileSync(path.join(output, '.nojekyll'), '');
 const alternateCover = path.join(root, 'cover-avelon.html');
 if (fs.existsSync(alternateCover)) fs.copyFileSync(alternateCover, path.join(output, 'cover-avelon.html'));
+const road = path.join(output, 'charging-road');
+fs.mkdirSync(road, { recursive: true });
+fs.copyFileSync(path.join(root, 'charging-road', 'index.html'), path.join(road, 'index.html'));
 console.log(`GitHub Pages site ready: ${output}`);
